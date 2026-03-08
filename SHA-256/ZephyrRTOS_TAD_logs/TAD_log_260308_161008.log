@@ -1,0 +1,8 @@
+"Task Aware Debugger for GDB" version 25.6.0 (202506250844)
+Copyright 2016-2025 NXP
+==================================
+16:09:20.448 INFO: [ZephyrRTOS] .config file could not be read [C:\Users\grtre\Documents\Embedded_SE\SWCyber\SourceCode\AES\frdmk64f_mbedtls_selftest\Debug\.config (El sistema no puede encontrar el archivo especificado)]
+16:09:20.448 INFO: [TadModel] DSF session ID 7 has started.
+16:09:28.222 INFO: [ZephyrRTOS] .config file could not be read [invalid launch in DSF session]
+16:09:28.222 INFO: [TadModel] DSF session ID 8 has started.
+16:10:08.900 INFO: [TadModel] DSF session ID 7 has ended.
