@@ -1,0 +1,11 @@
+"Task Aware Debugger for GDB" version 25.6.0 (202506250844)
+Copyright 2016-2025 NXP
+==================================
+22:36:11.241 INFO: [ZephyrRTOS] .config file could not be read [C:\Users\grtre\Documents\Embedded_SE\SWCyber\SourceCode\AES\frdmk64f_mbedtls_selftest\Debug\.config (El sistema no puede encontrar el archivo especificado)]
+22:36:11.241 INFO: [TadModel] DSF session ID 4 has started.
+22:36:15.58 INFO: [TadState] TAD state changed: DEBUG_STARTED -> DEBUG_INIT_0 (SUSPENDED, USER_REQUEST)
+22:36:16.55 INFO: [TadState] TAD state changed: DEBUG_INIT_0 -> DEBUG_INIT_1 (RESUMED, USER_REQUEST)
+22:36:16.87 INFO: [TadState] TAD state changed: DEBUG_INIT_1 -> DEBUG_SUSPENDED (SUSPENDED, BREAKPOINT)
+22:37:01.826 INFO: [TadState] TAD state changed: DEBUG_SUSPENDED -> DEBUG_RESUMED (RESUMED, USER_REQUEST)
+22:37:01.853 INFO: [TadState] TAD state changed: DEBUG_RESUMED -> READY (SUSPENDED, BREAKPOINT)
+22:37:28.139 INFO: [TadModel] DSF session ID 4 has ended.
