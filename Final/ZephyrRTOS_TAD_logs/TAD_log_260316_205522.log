@@ -1,0 +1,6 @@
+"Task Aware Debugger for GDB" version 25.6.0 (202506250844)
+Copyright 2016-2025 NXP
+==================================
+20:54:56.545 INFO: [ZephyrRTOS] .config file could not be read [C:\Users\grtre\Documents\Embedded_SE\SWCyber\SourceCode\Final\frdmrw612_mbedtls_selftest\Debug\.config (El sistema no puede encontrar el archivo especificado)]
+20:54:56.547 INFO: [TadModel] DSF session ID 0 has started.
+20:55:22.858 INFO: [TadModel] DSF session ID 0 has ended.
